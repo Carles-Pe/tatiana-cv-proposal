@@ -1,0 +1,9 @@
+---
+title: "Cite and credits"
+---
+
+::: {.callout-note appearance="simple"}
+To be written: the paper this code belongs to, and its authors.
+:::
+
+**Licence:** MIT.

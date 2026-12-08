@@ -1,0 +1,7 @@
+---
+title: "Cite and credits"
+---
+
+> Ouanes, N., González Grandón, T., Heitsch, H., Henrion, R. (2025). Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints. *Annals of Operations Research*.
+
+**Licence:** MIT.

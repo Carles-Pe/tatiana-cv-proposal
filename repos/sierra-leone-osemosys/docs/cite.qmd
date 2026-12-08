@@ -1,0 +1,12 @@
+---
+title: "Cite and credits"
+---
+
+::: {.credit-box}
+<p>Author of the repository: <strong>Alessandro Onori</strong>.</p>
+<p>Original code: Tatiana González Grandón's group. <span class="ph">[to be confirmed]</span></p>
+:::
+
+The repository has no licence file yet. Until it has one, link to it; do not copy its code.
+
+Proposed: Alessandro adds a line to his README crediting the original code, with a link back to this page, so the link works in both directions.

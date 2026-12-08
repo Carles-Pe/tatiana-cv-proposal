@@ -1,0 +1,15 @@
+---
+title: "Cite and credits"
+---
+
+## Authors
+
+Johannes Schwenzer (maintainer), Simone Maxand, **Tatiana González Grandón**.
+
+## How to cite
+
+Cite the package from CRAN (`citation("oRaklE")`) and the method paper:
+
+> González Grandón, T., et al. (2024). *Applied Energy*. doi:10.1016/j.apenergy.2023.122249
+
+**Licence:** MIT.

@@ -1,0 +1,16 @@
+---
+title: "OSeMOSYS for Sierra Leone"
+subtitle: "Long-term energy planning with seasonality"
+---
+
+::: {.credit-box}
+<p><strong>Student repository</strong> by Alessandro Onori: <a href="https://github.com/AleOnori98/OSeMOSYS-Jupyter-Project">AleOnori98/OSeMOSYS-Jupyter-Project</a>.</p>
+<p>Started from code written in Tatiana González Grandón's group and developed further by Alessandro.</p>
+<p><span class="ph">[Tatiana adds: one sentence on her original code and the year]</span></p>
+:::
+
+A long-term planning model of Sierra Leone's power system, built on **OSeMOSYS**, the open-source energy modelling system, with seasonal and monthly time resolution.
+
+The workflow uses the **MoManI** interface to set up the data and the **otoole** package to run the model and process the results, all from Jupyter notebooks. Hydropower capacity factors are derived in a notebook of their own.
+
+This page credits the work and links to it. The code stays in Alessandro's repository.

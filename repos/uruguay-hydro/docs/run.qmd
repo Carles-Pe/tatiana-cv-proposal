@@ -1,0 +1,13 @@
+---
+title: "How to run"
+---
+
+1. **Download** daily ERA5 precipitation for Uruguay from the Copernicus Climate Data Store (`Download data CDS Daily.R`).
+2. **Average over the catchments** using the basin shapefiles (`Catchment Area Precipitation with Shapefile.R`).
+3. **Make the figures**: the thesis figures come from the four scripts whose names start with `FINAL`:
+   - `FINALClimatologyPlot.R`: seasonal climatology 1995–2024.
+   - `FINALAnomalyENSOPlots.R`: rainfall anomalies in El Niño, La Niña and neutral seasons.
+   - `FINALAnomalyMJOPlots.R`: anomalies on active MJO days, wet and dry phases.
+   - `FINALAnomalySelectedYearsPlots.R`: anomalies in selected years.
+
+The index data are included: `onidata.txt` (ENSO) and `MJOindex.txt` (MJO).

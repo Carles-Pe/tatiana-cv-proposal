@@ -1,0 +1,10 @@
+---
+title: "Climate-OnSSET"
+subtitle: "Climate-risk-aware electrification planning"
+---
+
+Geospatial energy-access models usually choose the least-cost way to electrify each settlement. They do not ask which communities are most exposed to climate hazards, so plans can end up favouring places with *lower* climate vulnerability, while communities most at risk stay without resilient supply.
+
+Climate-OnSSET is a fork of the open-source **OnSSET** model that changes the planning objective: settlements and technologies can be prioritised by **climate risk, vulnerability and resilience** as well as cost.
+
+The repository includes an example workflow for Niger.

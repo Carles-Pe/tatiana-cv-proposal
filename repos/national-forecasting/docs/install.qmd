@@ -1,0 +1,9 @@
+---
+title: "Install"
+---
+
+You need R (for the statistical models) and Python with Jupyter (for the LSTM).
+
+::: {.callout-note appearance="simple"}
+To be written: the R and Python packages used.
+:::

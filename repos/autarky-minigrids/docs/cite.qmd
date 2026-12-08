@@ -1,0 +1,19 @@
+---
+title: "Cite and credits"
+---
+
+## How to cite
+
+If you use Autarky, please cite the method paper:
+
+> Ouanes, N., González Grandón, T., Heitsch, H., Henrion, R. (2025). Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints. *Annals of Operations Research*.
+
+A software paper for the *Journal of Open Source Software* is in preparation (`paper.md` in the repository). Once a release is archived on Zenodo, its DOI goes here.
+
+## People
+
+Listed in `AUTHORS.txt`: **Tatiana González Grandón**, **Nesrine Ouanes**, **Alessandro Onori**. Contributors on GitHub also include Carles Pedrals and David Ribes.
+
+## Licence
+
+Apache License 2.0.

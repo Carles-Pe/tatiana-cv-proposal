@@ -1,0 +1,31 @@
+---
+title: "How to run"
+---
+
+## Before you start
+
+Choose where results are saved. By default oRaklE uses a temporary folder that disappears when R closes. To keep results:
+
+```r
+data_directory <- getwd()
+```
+
+Set `verbose = TRUE` in the functions that accept it to see what happens and the plots as they are made.
+
+## Step by step
+
+Downloading load data needs your own ENTSO-E security token, free from the ENTSO-E Transparency Platform after registering.
+
+```r
+# Load data for France, 2017–2021, from ENTSO-E
+demand_data <- get_entsoE_data(2017, 2021, "France", api_key = Sys.getenv("ENTSOE_TOKEN"))
+
+# Fill gaps with the value from the same hour one week earlier
+demand_data_filled <- fill_missing_data(demand_data)
+```
+
+Then decompose the series, fit the long-, mid- and short-term models, and combine them into an hourly forecast.
+
+## All in one
+
+`full_forecast()` runs every step in order.

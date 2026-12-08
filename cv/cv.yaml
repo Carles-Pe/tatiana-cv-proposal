@@ -1,0 +1,111 @@
+# Tatiana's CV: the one file to edit.
+# Saving it on github.com rebuilds both the CV web page and the PDF.
+# Lines in [square brackets] are placeholders for Tatiana to replace.
+
+cv:
+  name: Tatiana González Grandón
+  headline: "[Tatiana adds: position], NTNU"
+  location: Trondheim, Norway
+  social_networks:
+    - network: GitHub
+      username: tatisgg
+  sections:
+    Research interests:
+      - "Energy access and decentralised electrification; mini-grid sizing and dispatch under uncertainty; chance-constrained optimisation; electricity demand forecasting; climate risk in energy planning."
+
+    Positions:
+      - "[Tatiana adds: positions, newest first, with years and institution]"
+
+    Education:
+      - "[Tatiana adds: degrees, with years and institution]"
+
+    Publications:
+      - title: Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints
+        authors:
+          - N. Ouanes
+          - "*T. González Grandón*"
+          - H. Heitsch
+          - R. Henrion
+        journal: Annals of Operations Research
+        date: 2025
+      - title: "[Tatiana adds: title]"
+        authors:
+          - "*T. González Grandón*"
+          - et al.
+        journal: Applied Energy
+        doi: 10.1016/j.apenergy.2023.122249
+        date: 2024
+      - title: "[Tatiana adds: the full list, or it is pulled from ORCID]"
+        authors: []
+
+    Research software:
+      - name: Autarky
+        date: 2025 – present
+        summary: Open-source Julia/JuMP framework for sizing and dispatch of mini-grids under four uncertainties, with deterministic, expected-value and chance-constrained models. Software paper for JOSS in preparation.
+        highlights:
+          - "[github.com/tatisgg/Autarky-Minigrids](https://github.com/tatisgg/Autarky-Minigrids)"
+      - name: Autarky web platform
+        date: 2025
+        summary: A web interface that runs the Autarky models for planners without programming.
+        highlights:
+          - "[autarky-minigrid.vercel.app](https://autarky-minigrid.vercel.app)"
+      - name: oRaklE
+        summary: R package on CRAN for multi-horizon electricity demand forecasting in hourly resolution. With J. Schwenzer and S. Maxand.
+        highlights:
+          - "[github.com/Autarky-Power/oraklE_R](https://github.com/Autarky-Power/oraklE_R)"
+      - name: Climate-OnSSET
+        summary: Climate-risk-aware extension of the OnSSET electrification planning model.
+        highlights:
+          - "[github.com/Energy-Access/climate-onsset](https://github.com/Energy-Access/climate-onsset)"
+
+    Supervision:
+      - "Student project thesis: ENSO, MJO and hydropower in Uruguay. [Tatiana adds: students, year]"
+      - "OSeMOSYS for Sierra Leone, developed by Alessandro Onori from code started in her group."
+      - "[Tatiana adds: other students supervised]"
+
+    Teaching:
+      - "Autarky used in the iDesignRES EU project and the EMP-A 2025 training, Addis Ababa."
+      - "[Tatiana adds: courses taught]"
+
+    Grants and projects:
+      - "[Tatiana adds: grants and research projects]"
+
+design:
+  theme: classic
+  page:
+    size: a4
+    show_footer: true
+    show_top_note: true
+  colors:
+    body: rgb(28, 43, 51)
+    name: rgb(28, 43, 51)
+    headline: rgb(85, 101, 109)
+    connections: rgb(14, 107, 102)
+    section_titles: rgb(14, 107, 102)
+    links: rgb(14, 107, 102)
+    footer: rgb(85, 101, 109)
+    top_note: rgb(85, 101, 109)
+  typography:
+    alignment: left
+    font_family:
+      body: Source Sans 3
+      name: Gentium Book Plus
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Gentium Book Plus
+    font_size:
+      name: 26pt
+  header:
+    alignment: left
+  section_titles:
+    type: with_partial_line
+
+locale:
+  language: english
+
+settings:
+  current_date: "2026-12-02"
+  render_command:
+    output_folder: rendercv_output
+    dont_generate_png: true
+    dont_generate_html: true

@@ -1,0 +1,9 @@
+---
+title: "Method"
+---
+
+Long-, mid- and short-term models, in the spirit of [oRaklE](../orakle/method.qmd): a yearly trend driven by macro-economic data, a daily seasonality driven by temperature and calendar, and an hourly profile.
+
+::: {.callout-note appearance="simple"}
+To be written: what the LSTM comparison showed.
+:::

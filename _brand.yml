@@ -1,0 +1,39 @@
+# One brand file for the landing page and every project's documentation.
+# The same file is shared by all repositories through the template.
+
+meta:
+  name: Tatiana González Grandón
+
+color:
+  palette:
+    ink: "#1C2B33"
+    paper: "#F6F8F7"
+    teal: "#0E6B66"
+    ochre: "#B7791F"
+    rule: "#D8E0DE"
+    muted: "#55656D"
+  foreground: ink
+  background: paper
+  primary: teal
+  secondary: muted
+  tertiary: ochre
+  light: "#EEF2F1"
+  dark: ink
+
+typography:
+  # Fonts are self-hosted in assets/fonts and declared in assets/theme.scss.
+  base:
+    family: Literata
+    size: 1.0625rem
+    line-height: 1.7
+  headings:
+    family: Literata
+    weight: 600
+    line-height: 1.2
+    color: ink
+  link:
+    color: teal
+    decoration: underline
+  monospace:
+    family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace
+    size: 0.88em

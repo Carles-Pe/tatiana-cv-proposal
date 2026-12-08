@@ -1,0 +1,20 @@
+---
+title: "Method"
+---
+
+## Data
+
+- ERA5 reanalysis precipitation (Copernicus Climate Data Store), daily, on a 0.25° grid.
+- The Oceanic Niño Index for ENSO phases, and the MJO index (phase and amplitude).
+- Catchment shapefiles for the Río Negro basin and the Uruguay river reservoirs.
+
+## Steps
+
+1. Compute the **seasonal climatology**: total rainfall per season (DJF, MAM, JJA, SON), averaged over 1995–2024, per grid cell.
+2. Classify each season as **El Niño, La Niña or neutral** from the ONI.
+3. Keep only **active MJO days** (amplitude ≥ 1) and group them into wet and dry phases.
+4. For each group, compute the **anomaly**: rainfall in that group minus the climatology, mapped over the catchments.
+
+<p><span class="ph">[Figure: rainfall anomaly in El Niño years, by season. Shown once the students agree.]</span></p>
+
+<p><span class="ph">[Figure: rainfall anomaly on wet-phase MJO days. Shown once the students agree.]</span></p>

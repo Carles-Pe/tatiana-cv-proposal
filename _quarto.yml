@@ -1,0 +1,63 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - cv/index.qmd
+    - projects/**/*.qmd
+    - github-profile/index.qmd
+  resources:
+    - /assets/fonts/*
+    - /assets/img/portrait.jpg
+    - /cv/Tatiana_Gonzalez_Grandon_CV.pdf
+
+metadata-files:
+  - _sidebars.yml
+
+lang: en
+date-format: "D MMMM YYYY"
+
+website:
+  title: "Tatiana González Grandón"
+  search:
+    location: navbar
+    type: textbox
+  page-navigation: true
+  navbar:
+    logo-alt: "Tatiana González Grandón"
+    left:
+      - text: "Research"
+        href: index.qmd#research
+      - text: "Projects"
+        href: projects/index.qmd
+      - text: "CV"
+        href: cv/index.qmd
+    right:
+      - icon: github
+        href: https://github.com/tatisgg
+        aria-label: "GitHub profile of tatisgg"
+  page-footer:
+    left: "© 2026 Tatiana González Grandón · draft for review, 8 December 2026"
+    right:
+      - text: "GitHub"
+        href: https://github.com/tatisgg
+      - text: "CV (PDF)"
+        href: cv/Tatiana_Gonzalez_Grandon_CV.pdf
+
+format:
+  html:
+    theme:
+      light: [brand, assets/theme.scss, assets/layout-common.scss, assets/layout-a.scss, assets/menu-drawer.scss]
+    toc: true
+    toc-title: "On this page"
+    toc-depth: 2
+    anchor-sections: true
+    smooth-scroll: false
+    link-external-newwindow: false
+    code-copy: true
+    highlight-style: github
+    include-after-body: assets/menu-drawer.html
+    include-in-header:
+      text: |
+        <meta name="robots" content="noindex, nofollow">
+        <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C2B33'/%3E%3Cpath d='M5 22 Q16 2 27 22' stroke='%23C8891F' stroke-width='3' fill='none'/%3E%3C/svg%3E">

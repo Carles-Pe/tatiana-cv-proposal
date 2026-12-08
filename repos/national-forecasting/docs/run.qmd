@@ -1,0 +1,9 @@
+---
+title: "How to run"
+---
+
+Run the three R scripts in order (long-term, mid-term, short-term), then open the LSTM notebook to compare.
+
+::: {.callout-note appearance="simple"}
+To be written: which data file each script reads, and what it produces.
+:::

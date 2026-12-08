@@ -1,0 +1,13 @@
+---
+title: "Cite and credits"
+---
+
+::: {.credit-box}
+<p><strong>Student project thesis</strong>, supervised by Tatiana González Grandón.</p>
+<p>Authors: <span class="ph">[to be confirmed with the students]</span></p>
+<p>Basin outline (shapefile): <span class="ph">[source, and permission to use it, to be confirmed]</span></p>
+:::
+
+Data: ERA5 reanalysis from the Copernicus Climate Change Service.
+
+<span class="ph">[Tatiana adds: the thesis title, year and link]</span>

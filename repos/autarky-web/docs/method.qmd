@@ -1,0 +1,7 @@
+---
+title: "Method"
+---
+
+The platform runs the same optimisation models as [Autarky](../autarky-minigrids/method.qmd): it minimises the net present cost of the system, under four ways of handling uncertainty in demand, weather and grid outages.
+
+Planned: moving the backend to Genie.jl for a full web service.

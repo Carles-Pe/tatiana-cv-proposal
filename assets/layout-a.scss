@@ -1,0 +1,52 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+/* Centred: menu rail on the left, everything else centred in the space beside it. */
+@media (min-width: 992px) {
+  #quarto-content:has(.landing) { --read: 58rem; }
+}
+.landing {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 640px);
+  gap: var(--s6);
+  justify-content: center;
+  align-items: start;
+}
+.landing-aside { position: sticky; top: calc(var(--s8) + var(--s4)); }
+.landing-aside img.portrait { max-width: 240px; width: 240px; margin-bottom: var(--s3); }
+.landing-aside .name { font-size: 1.45rem; margin-bottom: var(--s1); }
+.landing-aside .role { margin-bottom: var(--s3); }
+.landing-aside .cv-button { margin-top: var(--s3); }
+.landing-main .lede { line-height: 1.5; margin-top: -7px !important; }
+@media (max-width: 991.98px) {
+  .landing { grid-template-columns: minmax(0, 1fr); gap: var(--s4); }
+  .landing-aside { position: static; display: grid; grid-template-columns: 120px 1fr; gap: 0 var(--s3); align-items: start; }
+  .landing-aside img.portrait { width: 120px; max-width: 120px; grid-row: span 2; margin: 0; }
+  .landing-aside ul.contact, .landing-aside .cv-button { grid-column: 1 / -1; }
+  .landing-aside ul.contact { margin-top: var(--s3); }
+}
+
+/* Landing on desktop: the profile column sits right beside the side menu,
+   and the text is centred in the space that is left. */
+@media (min-width: 992px) {
+  body.nav-sidebar.docked #quarto-content.page-columns:has(.landing) main.content {
+    grid-column: rail-end / screen-end;
+    padding-left: var(--s5);
+    padding-right: var(--s5);
+  }
+  .landing { grid-template-columns: 240px minmax(0, 1fr); justify-content: stretch; gap: var(--s6); }
+  .landing-main { width: 100%; max-width: 680px; justify-self: center; }
+}
+
+/* Landing text block and profile grow on extra-large screens. */
+@media (min-width: 992px) {
+  .landing { grid-template-columns: 15rem minmax(0, 1fr); }
+  .landing-aside img.portrait { width: 15rem; max-width: 15rem; }
+  .landing-main { max-width: 41rem; }
+}
+@media (min-width: 1680px) {
+  .landing-main { max-width: 43rem; }
+}
+@media (min-width: 2200px) {
+  .landing-main { max-width: 45rem; }
+}

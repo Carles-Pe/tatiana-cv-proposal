@@ -1,0 +1,100 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+/* Shared layout rules for the three layout options.
+   Spacing scale: 8px steps. Menu rail 272px. Reading column 46rem. */
+:root {
+  --rail: 304px;
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 40px; --s6: 48px; --s8: 64px;
+  --read: 46rem;
+  --toc: 13rem;
+}
+
+/* ---------- Side menu: one indentation scale (0 / 12 / 24 px) ---------- */
+#quarto-sidebar.sidebar-navigation { padding: calc(var(--s4) - 5px) var(--s2) var(--s4) var(--s4) !important; }
+#quarto-sidebar .sidebar-menu-container { padding-top: 0 !important; }
+#quarto-sidebar .sidebar-menu-container > ul { margin: 0 !important; padding: 0; }
+#quarto-sidebar ul.sidebar-section { padding-left: 0 !important; margin: 0; }
+#quarto-sidebar .sidebar-item { margin: 0; padding: 0; }
+#quarto-sidebar .sidebar-item-container { padding: 0; margin: 0; }
+#quarto-sidebar .sidebar-item-container .sidebar-link,
+#quarto-sidebar .sidebar-item-container .sidebar-item-text { padding: 5px 0; margin: 0; }
+#quarto-sidebar .depth1 > .sidebar-item > .sidebar-item-container { padding-left: 12px; }
+#quarto-sidebar .depth2 > .sidebar-item > .sidebar-item-container { padding-left: 24px; }
+#quarto-sidebar .sidebar-item-toggle { padding: 0; margin-left: var(--s1); }
+#quarto-sidebar .sidebar-item-toggle .bi { font-size: .7rem; }
+#quarto-sidebar .sidebar-item-text,
+#quarto-sidebar .menu-text { font-family: var(--ui); font-size: .9rem; line-height: 1.4; }
+
+/* Theme headings: sentence case, on one line, with space above */
+#quarto-sidebar .sidebar-menu-container > ul > li.sidebar-item-section { margin-top: var(--s3); }
+#quarto-sidebar .sidebar-menu-container > ul > li.sidebar-item-section > .sidebar-item-container .menu-text {
+  text-transform: none; letter-spacing: 0; font-size: .82rem; font-weight: 600; color: var(--muted); white-space: nowrap;
+}
+#quarto-sidebar .sidebar-menu-container > ul > li.sidebar-item-section > .sidebar-item-container .sidebar-item-text { font-size: .82rem; }
+/* Project names: ink, medium weight; pages: regular, muted until active */
+#quarto-sidebar .depth1 > li.sidebar-item-section > .sidebar-item-container .menu-text { font-weight: 500; color: var(--ink); }
+#quarto-sidebar .depth2 .menu-text { color: var(--muted); }
+#quarto-sidebar .sidebar-link.active .menu-text { color: var(--teal); font-weight: 600; }
+/* Last items (CV) get the same space above as a theme heading */
+#quarto-sidebar .sidebar-menu-container > ul > li.sidebar-item-section + li.sidebar-item:not(.sidebar-item-section) { margin-top: var(--s3); }
+
+/* ---------- Page top: menu, breadcrumb and title start on one line ---------- */
+main.content { padding-top: var(--s4) !important; margin-top: 0 !important; }
+main.content > :first-child, main.content > :first-child > :first-child { margin-top: 0 !important; padding-top: 0 !important; }
+main.content > header#title-block-header,
+main.content > #title-block-header { margin-top: 0; }
+.quarto-title-breadcrumbs, nav.quarto-page-breadcrumbs { margin: 0 0 var(--s1); }
+#quarto-margin-sidebar { padding-top: var(--s4) !important; }
+#quarto-margin-sidebar > :first-child { margin-top: 0 !important; padding-top: 0 !important; }
+#quarto-margin-sidebar #TOC { padding-top: 0; margin-top: 0; }
+.project-bar { margin: var(--s2) 0 var(--s4); gap: var(--s1); }
+h2 { margin-top: var(--s6); }
+.nav-footer { padding: var(--s2) var(--s4); }
+
+/* ---------- Desktop grid: menu rail, then content (+ TOC) centred ---------- */
+@media (min-width: 992px) {
+  body.nav-sidebar.docked #quarto-content.page-columns {
+    grid-template-columns:
+      [screen-start rail-start] var(--rail)
+      [rail-end screen-start-inset] minmax(var(--s5), 1fr)
+      [page-start page-start-inset body-start-outset body-start body-content-start] minmax(0, var(--read))
+      [body-content-end body-end] var(--s6)
+      [body-end-outset toc-start] var(--toc)
+      [toc-end page-end-inset page-end] minmax(var(--s5), 1fr)
+      [screen-end-inset screen-end];
+  }
+  /* No on-page TOC: the reading column alone is centred */
+  body.nav-sidebar.docked #quarto-content.page-columns:not(:has(#TOC)) {
+    grid-template-columns:
+      [screen-start rail-start] var(--rail)
+      [rail-end screen-start-inset] minmax(var(--s5), 1fr)
+      [page-start page-start-inset body-start-outset body-start body-content-start] minmax(0, var(--read))
+      [body-content-end body-end body-end-outset toc-start toc-end page-end-inset page-end] minmax(var(--s5), 1fr)
+      [screen-end-inset screen-end];
+  }
+  body.nav-sidebar.docked #quarto-sidebar { grid-column: rail-start / rail-end; }
+  body.nav-sidebar.docked #quarto-margin-sidebar { grid-column: toc-start / toc-end; padding-left: 0; }
+  body.nav-sidebar.docked main.content { grid-column: body-content-start / body-content-end; }
+  main p, main li { max-width: none; }
+}
+
+/* ---------- Landing page (shared parts) ---------- */
+main.content:has(> .landing) > #title-block-header { display: none; }
+.landing { margin-top: 0; }
+.landing-main > :first-child { margin-top: 0; }
+.landing-main .lede { margin-top: 0; }
+figure.daycurve { margin: var(--s5) 0 var(--s2); }
+
+/* Quiet scrollbar on the menu rail */
+#quarto-sidebar { scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
+
+/* ---------- Extra-large screens ----------
+   The base size is 17px. Step it up to 18px and 19px, so text and the
+   reading column (in rem) grow together and lines stay about 80 characters. */
+@media (min-width: 1680px) {
+  :root { font-size: 18px; --rail: 320px; }
+}
+@media (min-width: 2200px) {
+  :root { font-size: 19px; --rail: 340px; }
+}

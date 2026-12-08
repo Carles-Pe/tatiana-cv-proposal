@@ -1,0 +1,92 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+/* Folding side menu (desktop only).
+   The menu is hidden off the left edge. It slides in when the pointer reaches
+   the left edge of the page or the "Menu" tab, and folds away when it leaves.
+   It slides over the page and dims the rest (class menu-overlay on <body>,
+   set in menu-drawer.html). The menu-push rules are kept, unused, in case the
+   "push the page aside" behaviour is wanted later. */
+
+@property --rail {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
+
+:root { --rail-open: 304px; --nav-h: 68px; --drawer-speed: .28s; }
+@media (min-width: 1680px) { :root { --rail-open: 320px; } }
+@media (min-width: 2200px) { :root { --rail-open: 340px; } }
+
+@media (min-width: 992px) {
+  /* With the menu folded, the page uses the full width. */
+  body.menu-drawer { --rail: 0px; transition: --rail var(--drawer-speed) ease; }
+  body.menu-drawer.menu-push.menu-open { --rail: var(--rail-open); }
+
+  body.menu-drawer #quarto-sidebar.sidebar {
+    position: fixed !important;
+    top: var(--nav-h) !important;
+    left: 0;
+    bottom: 0;
+    width: var(--rail-open) !important;
+    max-height: none !important;
+    height: auto !important;
+    z-index: 1040 !important;
+    background: var(--paper, #F6F7F5);
+    border-right: 1px solid var(--rule);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform var(--drawer-speed) ease, box-shadow var(--drawer-speed) ease, visibility 0s linear var(--drawer-speed);
+    overflow-y: auto;
+  }
+  body.menu-drawer.menu-open #quarto-sidebar.sidebar {
+    transform: none;
+    visibility: visible;
+    transition: transform var(--drawer-speed) ease, box-shadow var(--drawer-speed) ease, visibility 0s;
+  }
+  body.menu-drawer.menu-overlay.menu-open #quarto-sidebar.sidebar { box-shadow: 12px 0 32px rgba(28, 43, 51, .16); }
+
+  /* The left edge that opens the menu, and the visible tab on it. */
+  .menu-edge {
+    position: fixed; left: 0; top: var(--nav-h); bottom: 0; width: 20px; z-index: 1036;
+  }
+  .menu-handle {
+    position: fixed; left: 0; top: calc(var(--nav-h) + var(--s4, 32px)); z-index: 1037;
+    display: flex; align-items: center; gap: 8px;
+    writing-mode: vertical-rl; transform: rotate(180deg);
+    padding: 14px 7px; border: 1px solid var(--teal); border-left: none;
+    border-radius: 999px 0 0 999px;
+    background: #fff; color: var(--teal);
+    font-family: var(--ui); font-size: .78rem; font-weight: 500; letter-spacing: .04em;
+    cursor: pointer;
+    transition: opacity var(--drawer-speed) ease, background .15s ease, color .15s ease;
+  }
+  .menu-handle:hover, .menu-handle:focus-visible { background: var(--teal); color: #fff; }
+  .menu-handle .bars { display: inline-block; width: 12px; height: 9px; transform: rotate(90deg);
+    background: linear-gradient(currentColor 0 0) top / 100% 1.5px no-repeat,
+                linear-gradient(currentColor 0 0) center / 100% 1.5px no-repeat,
+                linear-gradient(currentColor 0 0) bottom / 100% 1.5px no-repeat; }
+  body.menu-open .menu-handle { opacity: 0; pointer-events: none; }
+
+  /* Dimmed page behind the menu (overlay only). */
+  .menu-shade {
+    position: fixed; left: 0; right: 0; top: var(--nav-h); bottom: 0; z-index: 1035;
+    background: rgba(28, 43, 51, .38);
+    opacity: 0; pointer-events: none;
+    transition: opacity var(--drawer-speed) ease;
+  }
+  body.menu-overlay.menu-open .menu-shade { opacity: 1; pointer-events: auto; }
+  body.menu-push .menu-shade { display: none; }
+
+  /* Landing: with the menu folded, the profile starts at the page edge. */
+  body.nav-sidebar.docked.menu-drawer #quarto-content.page-columns:has(.landing) main.content { padding-left: var(--s8, 64px); }
+}
+
+/* Phones and tablets keep Quarto's own collapsed menu. */
+@media (max-width: 991.98px) {
+  .menu-edge, .menu-handle, .menu-shade { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.menu-drawer, body.menu-drawer #quarto-sidebar.sidebar, .menu-shade, .menu-handle { transition: none !important; }
+}

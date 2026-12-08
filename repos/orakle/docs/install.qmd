@@ -1,0 +1,22 @@
+---
+title: "Install"
+---
+
+From CRAN:
+
+```r
+install.packages("oRaklE")
+```
+
+Development version from GitHub:
+
+```r
+install.packages("devtools")
+devtools::install_github("Autarky-Power/oraklE_R")
+```
+
+Then load it:
+
+```r
+library("oRaklE")
+```

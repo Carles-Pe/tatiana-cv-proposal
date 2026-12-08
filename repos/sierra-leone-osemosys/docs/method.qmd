@@ -1,0 +1,9 @@
+---
+title: "Method"
+---
+
+OSeMOSYS chooses the least-cost mix of power plants and fuels to meet demand over decades. This version adds seasonality, so that the variation of hydropower through the year shapes the plan.
+
+::: {.callout-note appearance="simple"}
+To be written with Alessandro: scenarios, data sources and main findings.
+:::

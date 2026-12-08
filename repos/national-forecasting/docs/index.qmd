@@ -1,0 +1,16 @@
+---
+title: "National electricity demand forecasting"
+subtitle: "Forecasting demand in a non-liberalised electricity market"
+---
+
+A forecasting tool for national electricity demand. It combines long-, mid- and short-term statistical models in R and compares them with a neural network (LSTM) in Python. See also [oRaklE](../orakle/index.qmd), the R package for the same task.
+
+## What is in the repository
+
+- `R_Code/`: `Longterm_model.R`, `Midterm_model.R`, `Shortterm_model.R`, a shared plot theme and the prepared data.
+- `Python_LSTM_model_code/`: the LSTM notebook.
+- `Datasets/`: hourly load 2013–2020, yearly load and macro-economic data 2001–2020, temperature and seasonal data.
+
+::: {.callout-note appearance="simple"}
+The repository has no README yet. This page is the first draft of one.
+:::

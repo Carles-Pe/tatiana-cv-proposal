@@ -1,0 +1,21 @@
+---
+title: "ENSO, MJO and hydropower in Uruguay"
+subtitle: "How climate oscillations shift rainfall over Uruguay's hydropower catchments"
+---
+
+::: {.credit-box}
+<p><strong>Student project thesis</strong>, supervised by Tatiana González Grandón.</p>
+<p>Authors: <span class="ph">[to be confirmed with the students]</span></p>
+<p>Repository: <span class="ph">[not yet public]</span></p>
+:::
+
+Uruguay's electricity relies heavily on hydropower, and hydropower relies on rain. This project asks how two climate oscillations change seasonal rainfall over the catchments that feed the dams:
+
+- **ENSO**, the El Niño–Southern Oscillation (El Niño, La Niña and neutral years), from the Oceanic Niño Index.
+- **MJO**, the Madden–Julian Oscillation, split into wet and dry phases on days when it is active.
+
+The study area is the Río Negro and Uruguay river basins, with the Salto Grande, Rincón del Bonete and Palmar reservoirs.
+
+<p><span class="ph">[Figure: average rainfall in each season, 1995–2024. Shown once the students agree to publish their results.]</span></p>
+
+Related to the group's SimSEE-based work on climate and hydropower, but working directly from the climate data, without SimSEE.

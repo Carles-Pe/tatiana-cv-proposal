@@ -1,0 +1,16 @@
+---
+title: "Mini-grid dispatch with joint chance constraints"
+subtitle: "Code for the 2025 Annals of Operations Research paper"
+---
+
+This repository holds the code behind *Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints*.
+
+A weakly-connected mini-grid depends on a main grid that fails often and for hours at a time. The model decides how to run the mini-grid so that, with a chosen probability, demand is met through **the whole outage**, not just hour by hour.
+
+The joint chance constraint model in [Autarky](../autarky-minigrids/index.qmd) builds on this method.
+
+## What is in the repository
+
+- `src/`: the Julia models: regular, expected value, individual and joint probability (`RegularProb.jl`, `Expected.jl`, `IndividualProb.jl`, `JointProb.jl`), input distributions and the entry point `main.jl`.
+- `Sample/`: sample input data.
+- `Results/`: results from the paper.

@@ -1,0 +1,89 @@
+---
+pagetitle: "Tatiana González Grandón"
+toc: false
+---
+
+::: {.content-visible when-profile="c"}
+```{=html}
+<section class="landing-band" id="landing-band" aria-label="About Tatiana González Grandón">
+  <div class="band-grid">
+    <img class="band-portrait" src="assets/img/portrait.jpg" alt="Portrait of Tatiana González Grandón">
+    <div class="band-text">
+      <p class="band-name" role="heading" aria-level="1">Tatiana González Grandón</p>
+      <p class="band-role"><span class="ph" title="To confirm">Position</span> NTNU, Trondheim</p>
+      <p class="band-lede">Tatiana González Grandón works on reliable, affordable electricity for places where the grid is weak or absent: sizing mini-grids under uncertainty, forecasting national demand, and planning electrification that takes climate risk into account.</p>
+      <ul class="band-contact">
+        <li><a href="https://github.com/tatisgg">GitHub</a></li>
+        <li><span class="ph" title="To confirm">E-mail</span></li>
+        <li><span class="ph" title="To confirm">ORCID</span></li>
+        <li><span class="ph" title="To confirm">Scholar</span></li>
+        <li><a class="band-cv" href="cv/index.html">Curriculum vitae</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<script>(function () { var b = document.getElementById("landing-band"), c = document.getElementById("quarto-content"); if (b && c) c.parentNode.insertBefore(b, c); })();</script>
+```
+:::
+
+::: {.landing}
+
+::: {.landing-aside}
+<img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Tatiana González Grandón">
+<p class="name">Tatiana González Grandón</p>
+<p class="role"><span class="ph">[Tatiana adds: position]</span><br>NTNU, Trondheim</p>
+<ul class="contact">
+<li><span class="k">E-mail</span><span class="ph">[to confirm]</span></li>
+<li><span class="k">GitHub</span><a href="https://github.com/tatisgg">tatisgg</a></li>
+<li><span class="k">ORCID</span><span class="ph">[to confirm]</span></li>
+<li><span class="k">Scholar</span><span class="ph">[to confirm]</span></li>
+</ul>
+<a class="cv-button" href="cv/index.qmd">Curriculum vitae</a>
+:::
+
+::: {.landing-main}
+<p class="lede">Tatiana González Grandón works on reliable, affordable electricity for places where the grid is weak or absent: sizing mini-grids under uncertainty, forecasting national demand, and planning electrification that takes climate risk into account.</p>
+
+{{< include _daycurve.md >}}
+
+## Research {#research}
+
+**Mini-grids under uncertainty.** How large should the solar array, battery and diesel set be, and how should they run, when demand, weather and grid outages are all uncertain? Her models use chance constraints, so that a mini-grid stays reliable through a whole outage, not only on average. This is the core of [Autarky](projects/autarky-minigrids/index.qmd).
+
+**Electricity demand forecasting.** Long-term, hourly forecasts of national demand from load, weather and macro-economic data, released as the R package [oRaklE](projects/orakle/index.qmd).
+
+**Climate risk and energy access.** Bringing climate vulnerability into electrification planning ([Climate-OnSSET](projects/climate-onsset/index.qmd)), and how climate oscillations shape hydropower ([Uruguay](projects/uruguay-hydro/index.qmd)).
+
+## Projects {#projects}
+
+Three of her projects, one per theme. Every project has its own documentation in the same five pages; the menu on the left lists them all, and [the projects page](projects/index.qmd) adds student work and earlier repositories.
+
+{{< include _landing-projects.md >}}
+
+## Publications {#publications}
+
+- Ouanes, N., **González Grandón, T.**, Heitsch, H., Henrion, R. (2025). Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints. *Annals of Operations Research*.
+- **González Grandón, T.**, et al. (2024). *Applied Energy*. [doi:10.1016/j.apenergy.2023.122249](https://doi.org/10.1016/j.apenergy.2023.122249)
+- Software: Schwenzer, J., Maxand, S., **González Grandón, T.** oRaklE: multi-horizon electricity demand forecasting in high resolution. R package, CRAN.
+
+<span class="ph">[Tatiana adds: the full list, or we link it from ORCID so it updates itself]</span>
+
+## Teaching and students {#teaching}
+
+- Supervision of the student project thesis on [ENSO, MJO and hydropower in Uruguay](projects/uruguay-hydro/index.qmd).
+- Original code for [OSeMOSYS for Sierra Leone](projects/sierra-leone-osemosys/index.qmd), developed further by Alessandro Onori.
+- Autarky has been used in teaching in the iDesignRES EU project and the EMP-A 2025 training in Addis Ababa.
+
+<span class="ph">[Tatiana adds: courses taught and students supervised]</span>
+
+## CV {#cv}
+
+The full [CV](cv/index.qmd) is on its own page, with a [PDF to download](cv/Tatiana_Gonzalez_Grandon_CV.pdf). It is built from one text file, so the page and the PDF always match.
+:::
+
+:::
+
+```{=html}
+<script>/* The landing page is not "Projects": clear the navbar highlight here. */
+document.querySelectorAll(".navbar .nav-link.active").forEach(a => a.classList.remove("active"));</script>
+```

@@ -1,0 +1,9 @@
+---
+title: "Method"
+---
+
+Standard OnSSET picks, for each settlement, the technology with the lowest levelised cost of electricity. Climate-OnSSET adds climate-risk and vulnerability layers to that choice, so that planners can weigh cost against risk and resilience, and prioritise electrification where communities are most exposed.
+
+::: {.callout-note appearance="simple"}
+To be written: the exact indicators and how they enter the prioritisation.
+:::

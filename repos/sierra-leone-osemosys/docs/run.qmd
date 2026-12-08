@@ -1,0 +1,11 @@
+---
+title: "How to run"
+---
+
+The notebooks in the repository:
+
+- `hydro_capacity_factors.ipynb`: hydropower capacity factors.
+- `osemosys_main_seasons.ipynb`: the model with seasons.
+- `osemosys_main - monthly.ipynb`: the model at monthly resolution.
+
+Settings are in `config.yaml`.

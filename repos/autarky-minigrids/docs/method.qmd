@@ -1,0 +1,24 @@
+---
+title: "Method"
+---
+
+## The objective
+
+Autarky minimises the **net present cost** of the system over its lifetime: capital investment, replacements, operation and fuel, minus salvage value, discounted year by year. Sizing (how much PV, battery, diesel) and hourly dispatch are decided together.
+
+## Handling uncertainty
+
+Forecast errors in demand and solar output, and the availability of the main grid, are treated as random. The four formulations differ in how strictly they protect the supply:
+
+- **Regular**: no uncertainty; the cheapest design, and the most fragile.
+- **Expected value**: penalises the expected shortfall with nonlinear cost terms.
+- **Individual chance constraints**: each hour must be covered with a chosen probability, using normal quantiles.
+- **Joint chance constraints**: all hours of an outage window must be covered *together* with a chosen probability. This is computed with the Genz algorithm for multivariate normal probabilities (the `jcc_genz` folder).
+
+## Full formulation
+
+The complete mathematical formulation is in [`docs/Autarky Mathematical Formulation.pdf`](https://github.com/tatisgg/Autarky-Minigrids/tree/main/docs) in the repository.
+
+::: {.callout-note appearance="simple"}
+To be written: a short worked example (one site, one week) comparing the four models' designs.
+:::

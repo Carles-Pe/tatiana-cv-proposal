@@ -1,0 +1,13 @@
+---
+title: "Install"
+---
+
+The repository provides a conda environment file:
+
+```bash
+git clone https://github.com/AleOnori98/OSeMOSYS-Jupyter-Project.git
+cd OSeMOSYS-Jupyter-Project
+conda env create -f environment.yml
+```
+
+See the [repository](https://github.com/AleOnori98/OSeMOSYS-Jupyter-Project) for the details.

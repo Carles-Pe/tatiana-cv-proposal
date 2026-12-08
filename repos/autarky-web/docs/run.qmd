@@ -1,0 +1,14 @@
+---
+title: "How to run"
+---
+
+1. Open the app and create a project.
+2. Enter the site: demand, solar resource, grid availability and costs.
+3. Choose the components (PV, battery, diesel, grid) and the model (deterministic, EVM, ICC or JCC).
+4. Run the optimisation and read the sizing, dispatch and cost results.
+
+For a closer look at results on your own computer, use the Streamlit viewer described in the [Autarky documentation](../autarky-minigrids/run.qmd).
+
+::: {.callout-note appearance="simple"}
+To be written: screenshots of each step.
+:::

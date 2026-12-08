@@ -1,0 +1,13 @@
+---
+title: "Method"
+---
+
+The method follows González Grandón et al. (2024) in *Applied Energy* and Zimmermann and Ziel (2024).
+
+1. **Decompose** the hourly load into a yearly trend, a daily seasonality and an hourly seasonality.
+2. **Long-term trend**: search over regression models with macro-economic covariates and select the best by out-of-sample accuracy.
+3. **Mid-term seasonality**: model daily demand from temperature, holidays and calendar effects.
+4. **Short-term seasonality**: model the hourly shape within each day.
+5. **Combine** the three forecasts and evaluate the accuracy on held-out years.
+
+The approach is modular, and each model-selection step stays visible, so it can be adapted to a country or region.

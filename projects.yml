@@ -1,0 +1,109 @@
+# The one list of projects. Adding a project = adding one entry here.
+# The hub collects each repository's docs/ folder into projects/<slug>/.
+# In the prototype the docs/ folders live in repos/<slug>/docs/ (a stand-in
+# for the real repositories); online, the build fetches them from GitHub.
+
+groups:
+  - id: minigrids
+    title: "Mini-grids and Autarky"
+    note: "Sizing and running mini-grids that stay reliable when the main grid fails."
+  - id: forecasting
+    title: "Forecasting"
+    note: "Electricity demand forecasts for national planning."
+  - id: climate
+    title: "Climate and hydropower"
+    note: "Climate risk in electrification planning, and climate signals in hydropower."
+  - id: students
+    title: "Student projects"
+    note: "Work started in her group and carried on by students, credited both ways."
+  - id: earlier
+    title: "Earlier work"
+    note: "Older repositories, kept for reference."
+  - id: writing
+    title: "Writing"
+    note: ""
+
+projects:
+  - slug: autarky-minigrids
+    title: "Autarky: mini-grid sizing and dispatch under uncertainty"
+    group: minigrids
+    owner: tatisgg
+    repo: tatisgg/Autarky-Minigrids
+    language: Julia, JuMP
+    status: "Active, JOSS paper in preparation"
+    summary: "Optimal sizing and dispatch of grid-connected mini-grids under four uncertainties: demand, weather, and the frequency and duration of grid outages. Deterministic, expected-value and chance-constrained models."
+    flagship: true
+
+  - slug: autarky-web
+    title: "Autarky web platform"
+    group: minigrids
+    owner: tatisgg
+    repo: tatisgg/Autarky-minigrid-Website
+    language: Next.js, Julia
+    status: "Live at autarky-minigrid.vercel.app"
+    summary: "A guided web interface that runs the Autarky models online for planners and agencies without programming."
+
+  - slug: minigrid-jcc
+    title: "Mini-grid dispatch with joint chance constraints"
+    short: "Joint chance constraints"
+    group: minigrids
+    owner: Autarky-Power
+    repo: Autarky-Power/Minigrid-JCC
+    language: Julia
+    status: "Paper code, Annals of Operations Research (2025)"
+    summary: "Code behind the economic dispatch of weakly-connected mini-grids under uncertainty, with reliability guaranteed over whole outage windows."
+
+  - slug: orakle
+    title: "oRaklE: multi-horizon electricity demand forecasting"
+    group: forecasting
+    owner: Autarky-Power
+    repo: Autarky-Power/oraklE_R
+    language: R, on CRAN
+    status: "Released, version 1.0.1"
+    summary: "An R package that forecasts national electricity demand hourly, years ahead, from demand, weather and macro-economic data. With J. Schwenzer and S. Maxand."
+
+  - slug: national-forecasting
+    title: "National electricity demand forecasting"
+    short: "National demand forecasting"
+    group: forecasting
+    owner: Autarky-Power
+    repo: Autarky-Power/National-Electricity-Forecasting
+    language: R, Python (LSTM)
+    status: "Paper code"
+    summary: "A forecasting tool for national electricity demand in a non-liberalised market: long-, mid- and short-term models and an LSTM comparison."
+
+  - slug: climate-onsset
+    title: "Climate-OnSSET: climate-risk-aware electrification planning"
+    group: climate
+    owner: Energy-Access
+    repo: Energy-Access/climate-onsset
+    language: Python, Jupyter
+    status: "Active, fork of OnSSET"
+    summary: "Extends the OnSSET geospatial model so that electrification plans weigh climate risk and vulnerability, not only least cost."
+
+  - slug: uruguay-hydro
+    title: "ENSO, MJO and hydropower in Uruguay"
+    short: "Hydropower in Uruguay"
+    group: students
+    owner: external
+    repo: ""
+    language: R
+    status: "Student project thesis, repository not yet public"
+    summary: "How El Niño, La Niña and the Madden–Julian Oscillation shift rainfall over the Río Negro and Salto Grande catchments that feed Uruguay's hydropower."
+
+  - slug: sierra-leone-osemosys
+    title: "OSeMOSYS for Sierra Leone"
+    group: students
+    owner: external
+    repo: AleOnori98/OSeMOSYS-Jupyter-Project
+    language: Python, Jupyter
+    status: "Student repository, Alessandro Onori"
+    summary: "Long-term energy planning for Sierra Leone with seasonality, built on OSeMOSYS, MoManI and otoole, from code first written in her group."
+
+earlier:
+  - { title: "orakle (first version)", repo: Autarky-Power/orakle, language: R, year: 2023 }
+  - { title: "Minigrid-Dispatch", repo: Autarky-Power/Minigrid-Dispatch, language: GAMS, year: 2022 }
+  - { title: "entsoe_api_for_R", repo: Autarky-Power/entsoe_api_for_R, language: R, year: 2022 }
+
+writing:
+  - { title: "Love Letter to Academia", repo: tatisgg/Love_Letter_to_Academia, note: "A letter to be read aloud where letters don't belong." }

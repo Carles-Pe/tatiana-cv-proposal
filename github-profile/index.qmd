@@ -1,0 +1,16 @@
+---
+title: "Proposed GitHub profile"
+subtitle: "What github.com/tatisgg would show above her repositories"
+sidebar: false
+toc: false
+---
+
+GitHub shows the README of a repository named after the account (`tatisgg/tatisgg`) at the top of the profile. Below it, six pinned repositories: Autarky-Minigrids, Autarky-minigrid-Website, oraklE_R, Minigrid-JCC, climate-onsset, Love_Letter_to_Academia. The fork JOSS-climate is not pinned.
+
+Every repository's *About* box links to its documentation page, and each README starts with a documentation badge, so the links go both ways.
+
+::: {.gh-frame}
+<span class="gh-label">tatisgg / README.md</span>
+
+{{< include README.md >}}
+:::

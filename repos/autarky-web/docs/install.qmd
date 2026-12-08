@@ -1,0 +1,14 @@
+---
+title: "Install"
+---
+
+Most people do not need to install anything: use the [live app](https://autarky-minigrid.vercel.app).
+
+To run it yourself, the repository has two parts:
+
+- `frontend/`: the Next.js app.
+- `backend/`: the Julia model and API, plus the Streamlit viewer.
+
+::: {.callout-note appearance="simple"}
+To be written: the exact commands to start the frontend and backend locally, and the environment variables they need.
+:::

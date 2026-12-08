@@ -1,0 +1,7 @@
+---
+title: "Curriculum vitae"
+sidebar: false
+toc: false
+---
+
+{{< include _generated-cv.md >}}

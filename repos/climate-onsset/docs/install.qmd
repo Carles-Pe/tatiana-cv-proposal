@@ -1,0 +1,11 @@
+---
+title: "Install"
+---
+
+OnSSET runs in Python, most easily through Jupyter Notebook. The recommended route is Anaconda with the environment file in the repository:
+
+```bash
+git clone https://github.com/Energy-Access/climate-onsset.git
+cd climate-onsset
+conda env create -f onsset_env.yml
+```

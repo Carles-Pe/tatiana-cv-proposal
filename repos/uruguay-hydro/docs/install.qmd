@@ -1,0 +1,18 @@
+---
+title: "Install"
+---
+
+The analysis is written in R. Main packages: `terra`, `sf`, `ncdf4`, `ggplot2`, `dplyr`, `lubridate`, `cowplot`, `rnaturalearth`, and `ecmwfr` for downloading ERA5 data.
+
+```r
+install.packages(c("terra", "sf", "ncdf4", "ggplot2", "dplyr", "lubridate",
+                   "cowplot", "rnaturalearth", "rnaturalearthdata", "ecmwfr"))
+```
+
+To download data you need your own free account and API key at the Copernicus Climate Data Store, stored on your computer, not in the code.
+
+::: {.callout-note appearance="simple"}
+## Not yet public
+
+The code will be published in its own repository once it is prepared for sharing and the authors agree.
+:::

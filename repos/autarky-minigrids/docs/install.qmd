@@ -1,0 +1,27 @@
+---
+title: "Install"
+---
+
+## What you need
+
+- Julia 1.10 or newer.
+- Python 3.10 or newer, only for the results viewer.
+
+## Get the code and its environment
+
+```bash
+git clone https://github.com/tatisgg/Autarky-Minigrids.git
+cd Autarky-Minigrids
+julia --project=. -e 'using Pkg; Pkg.instantiate()'
+```
+
+This installs JuMP, HiGHS, Ipopt, Distributions, YAML and the rest, at the versions pinned in `Manifest.toml`.
+
+## Solvers
+
+Everything runs on open-source solvers: **HiGHS** for the deterministic model, and **Ipopt** with the MUMPS linear solver for EVM, ICC and JCC.
+
+Two optional solvers work if you hold a licence:
+
+- **HSL** (ma27, ma57, …): get `HSL_jll` from the HSL licensing portal, add it with `Pkg.develop(path="<path to HSL_jll.jl>")` and set `linear_solver` in `ipopt_options`. The repository does not ship HSL.
+- **Gurobi**: add `Gurobi` to the environment and set `solver_name: Gurobi` in the deterministic `parameters.yaml`.

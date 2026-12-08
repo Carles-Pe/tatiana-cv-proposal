@@ -1,0 +1,18 @@
+---
+title: "oRaklE"
+subtitle: "Multi-horizon electricity demand forecasting in high resolution"
+---
+
+oRaklE is an R package that forecasts a country's electricity demand **hour by hour, years ahead**. It is on CRAN (version 1.0.1).
+
+It splits the demand series into three parts and models each with the data that drives it:
+
+| Component | Drivers |
+|---|---|
+| Long-term trend (yearly) | Population, GDP and other macro-economic indicators |
+| Mid-term seasonality (daily) | Temperature and holidays |
+| Short-term seasonality (hourly) | Holidays and the shape of each day |
+
+Data come in automatically: load from the ENTSO-E Transparency Platform, plus weather and macro-economic sources. Countries outside ENTSO-E can supply their own data; the package includes a South African example.
+
+The modules can be used one by one, or all at once with `full_forecast()`.

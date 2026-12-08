@@ -1,0 +1,77 @@
+<script>
+/* Folding side menu: opens at the left edge or the "Menu" tab, folds away when
+   the pointer leaves, and dims the page while it is open. */
+(function () {
+  var body = document.body;
+  var sidebar = document.getElementById("quarto-sidebar");
+  if (!sidebar) return;
+  body.classList.add("menu-drawer", "menu-overlay");
+
+  var edge = document.createElement("div");
+  edge.className = "menu-edge";
+  edge.setAttribute("aria-hidden", "true");
+
+  var handle = document.createElement("button");
+  handle.type = "button";
+  handle.className = "menu-handle";
+  handle.setAttribute("aria-controls", "quarto-sidebar");
+  handle.setAttribute("aria-expanded", "false");
+  handle.innerHTML = '<span class="bars" aria-hidden="true"></span><span>Menu</span>';
+
+  var shade = document.createElement("div");
+  shade.className = "menu-shade";
+  shade.setAttribute("aria-hidden", "true");
+
+  // The shade shares the menu's parent, so the menu always stays above it.
+  sidebar.parentNode.insertBefore(shade, sidebar);
+  body.appendChild(edge);
+  body.appendChild(handle);
+
+  var header = document.getElementById("quarto-header");
+  function setNavHeight() {
+    var h = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+    body.style.setProperty("--nav-h", h + "px");
+  }
+  setNavHeight();
+  addEventListener("resize", setNavHeight);
+  addEventListener("scroll", setNavHeight, { passive: true });
+
+  var timer;
+  function open() {
+    clearTimeout(timer);
+    body.classList.add("menu-open");
+    handle.setAttribute("aria-expanded", "true");
+  }
+  function closeSoon() {
+    clearTimeout(timer);
+    timer = setTimeout(close, 280);
+  }
+  function close() {
+    clearTimeout(timer);
+    body.classList.remove("menu-open");
+    handle.setAttribute("aria-expanded", "false");
+  }
+
+  edge.addEventListener("mouseenter", open);
+  handle.addEventListener("mouseenter", open);
+  sidebar.addEventListener("mouseenter", open);
+  sidebar.addEventListener("mouseleave", closeSoon);
+  edge.addEventListener("mouseleave", closeSoon);
+  shade.addEventListener("click", close);
+  shade.addEventListener("mouseenter", closeSoon);
+
+  handle.addEventListener("click", function () {
+    if (body.classList.contains("menu-open")) { close(); return; }
+    open();
+    var current = sidebar.querySelector(".sidebar-link.active") || sidebar.querySelector("a");
+    if (current) current.focus({ preventScroll: true });
+  });
+  sidebar.addEventListener("focusin", open);
+  sidebar.addEventListener("focusout", function (e) {
+    if (!sidebar.contains(e.relatedTarget)) closeSoon();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && body.classList.contains("menu-open")) { close(); handle.focus(); }
+  });
+})();
+</script>

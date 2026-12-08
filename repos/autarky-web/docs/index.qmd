@@ -1,0 +1,20 @@
+---
+title: "Autarky web platform"
+subtitle: "Mini-grid optimisation from a browser"
+---
+
+The web platform puts the [Autarky models](../autarky-minigrids/index.qmd) online, so that engineers, researchers, policymakers and electrification agencies can design a mini-grid through a guided interface, without writing code.
+
+It is free and open source, built on published methods (including chance-constrained stochastic optimisation), and designed for low-resource settings.
+
+## How it is built
+
+| Layer | What it does |
+|---|---|
+| Frontend | Next.js, deployed on Vercel. Guides the user through setting up a project, configuring the system and running it. |
+| Backend | Julia and JuMP behind small HTTP APIs. Stores inputs, sets up and validates models, runs the solver, returns results as CSV. |
+| Optimisation engine | The four Autarky models: deterministic, expected value, ICC and JCC. |
+
+## Links
+
+- Live app: [autarky-minigrid.vercel.app](https://autarky-minigrid.vercel.app)

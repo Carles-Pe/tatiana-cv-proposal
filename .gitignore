@@ -1,0 +1,14 @@
+# Build output and files the build generates
+_site/
+.quarto/
+projects/
+_sidebars.yml
+_landing-projects.md
+cv/_generated-cv.md
+cv/rendercv_output/
+cv/*.pdf
+.venv/
+__pycache__/
+
+/.quarto/
+**/*.quarto_ipynb

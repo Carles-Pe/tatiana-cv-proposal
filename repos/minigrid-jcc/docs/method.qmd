@@ -1,0 +1,9 @@
+---
+title: "Method"
+---
+
+Demand and renewable forecast errors are modelled as random variables. A **joint chance constraint** requires that, with probability at least *p*, supply covers demand in every hour of an outage window at the same time. The probability of this joint event is computed from the multivariate distribution of the errors.
+
+Compared with individual (hour-by-hour) constraints, the joint version gives a reliability guarantee that matches how outages are experienced, at a higher computational cost.
+
+See the paper for the full formulation.

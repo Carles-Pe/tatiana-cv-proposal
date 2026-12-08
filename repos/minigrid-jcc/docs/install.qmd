@@ -1,0 +1,13 @@
+---
+title: "Install"
+---
+
+You need Julia.
+
+```bash
+git clone https://github.com/Autarky-Power/Minigrid-JCC.git
+```
+
+::: {.callout-note appearance="simple"}
+To be written: the Julia packages and solver the code expects. The repository has no `Project.toml` yet; adding one would make this a single command.
+:::

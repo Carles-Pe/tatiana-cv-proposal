@@ -1,0 +1,14 @@
+---
+title: "How to run"
+---
+
+Parameters are set in `src/params.jl`; the entry point is `src/main.jl`.
+
+```bash
+cd src
+julia main.jl
+```
+
+::: {.callout-note appearance="simple"}
+To be written: how to choose between the four models and where results are written.
+:::

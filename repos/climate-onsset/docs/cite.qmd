@@ -1,0 +1,11 @@
+---
+title: "Cite and credits"
+---
+
+Built on [OnSSET](https://github.com/OnSSET/onsset), the Open Source Spatial Electrification Tool.
+
+Contact named in the repository: Tatiana González Grandón and two NTNU colleagues. <span class="ph">[Tatiana adds: co-authors' names]</span>
+
+::: {.callout-note appearance="simple"}
+To be written: the citation, once there is a paper or a release DOI.
+:::

@@ -1,0 +1,39 @@
+---
+title: "How to run"
+---
+
+## Run a model
+
+Each model has its own folder: `deterministic/`, `expected_values/`, `icc/` and `jcc_genz/`.
+
+```bash
+cd autarky/<model>/src
+julia --project=../../.. main.jl
+```
+
+Results are written as CSV files to the model's `results/` folder.
+
+## Inputs
+
+Every model reads its `inputs/` folder:
+
+| File | What it holds |
+|---|---|
+| `parameters.yaml` | Project and technology settings |
+| `load.csv` | Demand profile |
+| `solar_unit.csv` | PV output per installed unit |
+| `wind_unit.csv` | Wind output (optional) |
+| `grid_cost.csv`, `grid_price.csv` | Grid tariffs (optional) |
+| `grid_availability.csv` | When the main grid is up or down |
+| `solar_errors_*.csv`, `load_errors_*.csv` | Forecast error samples (EVM, ICC, JCC) |
+
+## Look at the results
+
+Autarky includes a Streamlit viewer to inspect inputs, compare dispatch, sizing, costs, LCOE and NPC, and set projects side by side.
+
+```bash
+cd autarky/app
+streamlit run app.py
+```
+
+Copy a run's `inputs/` and `results/` folders into `projects/<your project>/` inside the app folder to see it there.

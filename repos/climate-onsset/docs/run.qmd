@@ -1,0 +1,14 @@
+---
+title: "How to run"
+---
+
+Work through the notebooks in order:
+
+1. `1. OnSSET_Calibration.ipynb`: calibrate the base year.
+2. `2. OnSSET_Scenarios.ipynb` (or `..._MultipleTimeSteps.ipynb`): run the electrification scenarios.
+
+The climate example lives in `climate_example_workflow_niger/`.
+
+::: {.callout-note appearance="simple"}
+To be written: which climate layers are needed and where to get them.
+:::

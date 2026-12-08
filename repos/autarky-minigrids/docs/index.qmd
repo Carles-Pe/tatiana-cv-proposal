@@ -1,0 +1,33 @@
+---
+title: "Autarky"
+subtitle: "Sizing and dispatch of mini-grids under uncertainty"
+---
+
+Autarky finds the least-cost way to build and run a decentralised mini-grid (solar PV, batteries, diesel, wind and an optional connection to the main grid) when four things are uncertain: **demand**, **weather**, and how **often** and how **long** the main grid fails.
+
+It is written for rural electrification and energy resilience. The models are implemented in Julia with JuMP and minimise the **net present cost** over a multi-year horizon: investment, replacement, operation and salvage value, with optional seasonality.
+
+## Four models, from fast to robust
+
+| Model | What it assumes | Reliability it guarantees | Runtime |
+|---|---|---|---|
+| Regular (deterministic) | Perfect foresight | None | Fast |
+| Expected value (EVM) | Penalises the expected forecast error | On average | Moderate |
+| Individual chance constraints (ICC) | A confidence level for every hour | Hour by hour | Moderate |
+| Joint chance constraints (JCC) | A confidence level over a whole outage window | ≥ 90 % over κ hours | Minutes |
+
+The joint chance constraints are the distinctive part: they keep the system reliable across an entire grid outage, not only hour by hour. See [Method](method.qmd).
+
+## What it has been used for
+
+- Probabilistic analysis of mini-grids islanding during main-grid outages.
+- Sizing and dispatch for informal settlements, for example Kingstone in Mukuru, Nairobi.
+- Comparing grid-tied and stand-alone planning across geographies and regulations.
+- Teaching: the iDesignRES EU project and the EMP-A 2025 training in Addis Ababa.
+
+Ongoing work extends Autarky to swarm-grids and to tariff design under uncertainty.
+
+## Also part of Autarky
+
+- [Autarky web platform](../autarky-web/index.qmd): run the models from a browser.
+- [Joint chance constraints](../minigrid-jcc/index.qmd): the code behind the 2025 paper.
