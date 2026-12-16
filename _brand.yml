@@ -8,13 +8,14 @@ color:
   palette:
     ink: "#1C2B33"
     paper: "#F6F8F7"
-    teal: "#0E6B66"
+    green: "#3B7632"
+    cvgreen: "#59B24C"
     ochre: "#B7791F"
     rule: "#D8E0DE"
     muted: "#55656D"
   foreground: ink
   background: paper
-  primary: teal
+  primary: green
   secondary: muted
   tertiary: ochre
   light: "#EEF2F1"
@@ -32,7 +33,7 @@ typography:
     line-height: 1.2
     color: ink
   link:
-    color: teal
+    color: green
     decoration: underline
   monospace:
     family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace

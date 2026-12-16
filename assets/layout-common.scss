@@ -35,7 +35,7 @@
 /* Project names: ink, medium weight; pages: regular, muted until active */
 #quarto-sidebar .depth1 > li.sidebar-item-section > .sidebar-item-container .menu-text { font-weight: 500; color: var(--ink); }
 #quarto-sidebar .depth2 .menu-text { color: var(--muted); }
-#quarto-sidebar .sidebar-link.active .menu-text { color: var(--teal); font-weight: 600; }
+#quarto-sidebar .sidebar-link.active .menu-text { color: var(--green-text); font-weight: 600; }
 /* Last items (CV) get the same space above as a theme heading */
 #quarto-sidebar .sidebar-menu-container > ul > li.sidebar-item-section + li.sidebar-item:not(.sidebar-item-section) { margin-top: var(--s3); }
 

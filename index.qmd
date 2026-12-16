@@ -3,46 +3,22 @@ pagetitle: "Tatiana González Grandón"
 toc: false
 ---
 
-::: {.content-visible when-profile="c"}
-```{=html}
-<section class="landing-band" id="landing-band" aria-label="About Tatiana González Grandón">
-  <div class="band-grid">
-    <img class="band-portrait" src="assets/img/portrait.jpg" alt="Portrait of Tatiana González Grandón">
-    <div class="band-text">
-      <p class="band-name" role="heading" aria-level="1">Tatiana González Grandón</p>
-      <p class="band-role"><span class="ph" title="To confirm">Position</span> NTNU, Trondheim</p>
-      <p class="band-lede">Tatiana González Grandón works on reliable, affordable electricity for places where the grid is weak or absent: sizing mini-grids under uncertainty, forecasting national demand, and planning electrification that takes climate risk into account.</p>
-      <ul class="band-contact">
-        <li><a href="https://github.com/tatisgg">GitHub</a></li>
-        <li><span class="ph" title="To confirm">E-mail</span></li>
-        <li><span class="ph" title="To confirm">ORCID</span></li>
-        <li><span class="ph" title="To confirm">Scholar</span></li>
-        <li><a class="band-cv" href="cv/index.html">Curriculum vitae</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-<script>(function () { var b = document.getElementById("landing-band"), c = document.getElementById("quarto-content"); if (b && c) c.parentNode.insertBefore(b, c); })();</script>
-```
-:::
-
 ::: {.landing}
 
 ::: {.landing-aside}
 <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Tatiana González Grandón">
-<p class="name">Tatiana González Grandón</p>
-<p class="role"><span class="ph">[Tatiana adds: position]</span><br>NTNU, Trondheim</p>
+<p class="name"><span class="first">Tatiana</span> <span class="last">González Grandón</span></p>
+<p class="role">Senior Researcher, NTNU, Faculty of Economics</p>
 <ul class="contact">
-<li><span class="k">E-mail</span><span class="ph">[to confirm]</span></li>
+<li><span class="k">E-mail</span><a href="mailto:tatiana.grandon@ntnu.no">tatiana.grandon@ntnu.no</a></li>
 <li><span class="k">GitHub</span><a href="https://github.com/tatisgg">tatisgg</a></li>
-<li><span class="k">ORCID</span><span class="ph">[to confirm]</span></li>
-<li><span class="k">Scholar</span><span class="ph">[to confirm]</span></li>
+<li><span class="k">ORCID</span><a href="https://orcid.org/0000-0001-6587-0144">0000-0001-6587-0144</a></li>
 </ul>
 <a class="cv-button" href="cv/index.qmd">Curriculum vitae</a>
 :::
 
 ::: {.landing-main}
-<p class="lede">Tatiana González Grandón works on reliable, affordable electricity for places where the grid is weak or absent: sizing mini-grids under uncertainty, forecasting national demand, and planning electrification that takes climate risk into account.</p>
+<p class="lede">Tatiana González Grandón is a Senior Researcher at NTNU’s Faculty of Economics. She works on reliable, affordable electricity for places where the grid is weak or absent: sizing mini-grids under uncertainty, forecasting national demand, energy communities, and planning electrification that takes climate risk into account.</p>
 
 {{< include _daycurve.md >}}
 
@@ -54,6 +30,10 @@ toc: false
 
 **Climate risk and energy access.** Bringing climate vulnerability into electrification planning ([Climate-OnSSET](projects/climate-onsset/index.qmd)), and how climate oscillations shape hydropower ([Uruguay](projects/uruguay-hydro/index.qmd)).
 
+**Energy communities and swarm electrification.** Operations research for citizen energy communities, with the first pilot community in Trondheim (OPEN4CEC) and decentralised communities with a decentralised economy (DECODE, which she leads). Community-led swarm grids in Madagascar, and when isolated grids should interconnect (*Energy Economics*, 2026).
+
+**The politics of energy access.** Who decides how rural Africa is electrified, and who carries the risk: disobedient energy modelling with citizen communities (*Science as Culture*, forthcoming), and work on mini-grid finance and the epistemic politics of energy access.
+
 ## Projects {#projects}
 
 Three of her projects, one per theme. Every project has its own documentation in the same five pages; the menu on the left lists them all, and [the projects page](projects/index.qmd) adds student work and earlier repositories.
@@ -62,23 +42,37 @@ Three of her projects, one per theme. Every project has its own documentation in
 
 ## Publications {#publications}
 
-- Ouanes, N., **González Grandón, T.**, Heitsch, H., Henrion, R. (2025). Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints. *Annals of Operations Research*.
-- **González Grandón, T.**, et al. (2024). *Applied Energy*. [doi:10.1016/j.apenergy.2023.122249](https://doi.org/10.1016/j.apenergy.2023.122249)
-- Software: Schwenzer, J., Maxand, S., **González Grandón, T.** oRaklE: multi-horizon electricity demand forecasting in high resolution. R package, CRAN.
+Selected; the [full list](cv/index.qmd#journal-articles) has 11 journal articles, 4 book chapters and 3 submitted manuscripts.
 
-<span class="ph">[Tatiana adds: the full list, or we link it from ORCID so it updates itself]</span>
+- Ouanes, N., **González Grandón, T.**, Fuchs, I., Gabriel, S. (2026). Isolated or Interconnected? An Equilibrium Framework for Swarm Electrification in Rural Energy Planning. *Energy Economics*.
+- **González Grandón, T.**, Campagna, L. (2026). Disobedient Energy Modelling: A Method for Co-Producing Citizen Energy Communities. *Science as Culture* (forthcoming).
+- Ribes Marzá, D., **González Grandón, T.** (2026). Quantum annealing for joint chance-constrained unit commitment. *Journal of Mathematics in Industry*.
+- Ouanes, N., **González Grandón, T.**, Heitsch, H., Henrion, R. (2024). Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints. *Annals of Operations Research*.
+- **González Grandón, T.**, Schwenzer, J., Steens, T., Breuing, J. (2024). National Electricity Forecast based on ARIMA and LSTM Neural Network: Case of Ukraine. *Applied Energy* 355. [doi:10.1016/j.apenergy.2023.122249](https://doi.org/10.1016/j.apenergy.2023.122249)
 
 ## Teaching and students {#teaching}
 
-- Supervision of the student project thesis on [ENSO, MJO and hydropower in Uruguay](projects/uruguay-hydro/index.qmd).
-- Original code for [OSeMOSYS for Sierra Leone](projects/sierra-leone-osemosys/index.qmd), developed further by Alessandro Onori.
+**PhD supervision**
+
+- Nesrine Ouanes (Humboldt-Universität zu Berlin), main supervisor; expected completion November 2026.
+- Laura Campagna (NTNU / Peace Research Institute Oslo), main supervisor, 2025–2028; Cedar Patterson (University of Oslo), co-supervisor with Prof. Andrea Nightingale.
+- Main PhD supervisor, FME NorthWind Sustainability, from 2027 (recruitment ongoing).
+
+**Teaching**
+
+- Short Lecturer, Climate and Energy Economics, Pan African University Water, Energy and Climate Change, Algeria (2025–2028).
+- Coordinator, DAAD EPOS master’s programme in Energy and Environment, Europa-Universität Flensburg (2022–2023).
+- Scientist and Lecturer, Humboldt-Universität zu Berlin, Faculty of Economics (2018–2022).
 - Autarky has been used in teaching in the iDesignRES EU project and the EMP-A 2025 training in Addis Ababa.
 
-<span class="ph">[Tatiana adds: courses taught and students supervised]</span>
+**Student projects**
+
+- Supervision of the student project thesis on [ENSO, MJO and hydropower in Uruguay](projects/uruguay-hydro/index.qmd).
+- Original code for [OSeMOSYS for Sierra Leone](projects/sierra-leone-osemosys/index.qmd), developed further by Alessandro Onori.
 
 ## CV {#cv}
 
-The full [CV](cv/index.qmd) is on its own page, with a [PDF to download](cv/Tatiana_Gonzalez_Grandon_CV.pdf). It is built from one text file, so the page and the PDF always match.
+Positions, degrees, awards, research funding and the full publication list are in the [CV](cv/index.qmd), also as a [PDF](cv/Tatiana_Gonzalez_Grandon_CV.pdf).
 :::
 
 :::

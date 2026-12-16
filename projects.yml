@@ -50,7 +50,7 @@ projects:
     owner: Autarky-Power
     repo: Autarky-Power/Minigrid-JCC
     language: Julia
-    status: "Paper code, Annals of Operations Research (2025)"
+    status: "Paper code, Annals of Operations Research (2024)"
     summary: "Code behind the economic dispatch of weakly-connected mini-grids under uncertainty, with reliability guaranteed over whole outage windows."
 
   - slug: orakle

@@ -4,8 +4,10 @@ title: "Cite and credits"
 
 Built on [OnSSET](https://github.com/OnSSET/onsset), the Open Source Spatial Electrification Tool.
 
-Contact named in the repository: Tatiana González Grandón and two NTNU colleagues. <span class="ph">[Tatiana adds: co-authors' names]</span>
+Authors: Pedro Crespo del Granado, Tatiana González Grandón, Jens Eggen Skaug and Sondre Midtbu Skjerven, Department of Industrial Economics and Technology Management, NTNU.
+
+A software paper, *Climate-OnSSET: Climate-risk prioritization for spatial electrification planning*, is in preparation for the Journal of Open Source Software.
 
 ::: {.callout-note appearance="simple"}
-To be written: the citation, once there is a paper or a release DOI.
+To be written: the citation, once the paper or a release DOI is out.
 :::

@@ -1,0 +1,96 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+/* Style taken from her printed CV (moderncv): the name in two tones,
+   a short green bar before each section title, a thin green photo frame,
+   and dates in a narrow right-aligned column on the CV page. */
+
+:root {
+  --name-first: #7D8285;  /* light grey, 3.6:1: large text only */
+  --name-last: #3E474C;
+}
+
+/* Name in two tones, thin sans, as on her CV */
+.landing-aside .name,
+.cv-head .cv-name {
+  font-family: var(--ui);
+  font-weight: 300;
+  letter-spacing: -0.005em;
+  line-height: 1.12;
+}
+.landing-aside .name { font-size: 1.75rem; margin: 0 0 .45rem; }
+.landing-aside .name .first, .cv-head .first { color: var(--name-first); }
+.landing-aside .name .last, .cv-head .last { color: var(--name-last); }
+
+/* Contact list: label above the value, so long values never wrap or overflow */
+.landing-aside ul.contact li { display: block; padding: .45rem 0; }
+.landing-aside ul.contact .k { display: block; width: auto; font-size: .76rem; letter-spacing: .02em; margin-bottom: .05rem; }
+.landing-aside ul.contact a { white-space: nowrap; font-size: .9rem; }
+
+/* Thin green frame around the portrait */
+.landing-aside img.portrait {
+  border: 1.5px solid var(--green);
+  padding: 3px;
+  background: #fff;
+}
+
+/* Short green bar before section titles */
+.landing-main h2::before,
+.cv-section h2::before {
+  content: "";
+  display: inline-block;
+  width: 2.2rem;
+  height: .3rem;
+  margin-right: .75rem;
+  vertical-align: .2em;
+  background: var(--green);
+  border-radius: 1px;
+}
+
+/* CV page: header, section titles and entries as on her PDF */
+.cv-head {
+  margin: .5rem 0 1.8rem;
+  padding-bottom: .9rem;
+  border-bottom: 1px solid var(--rule);
+}
+.cv-head .cv-name { font-size: 2.7rem; margin: 0 0 .5rem; }
+.cv-head .cv-headline { font-family: var(--ui); color: var(--muted); margin: 0 0 .2rem; }
+.cv-head .cv-links { font-family: var(--ui); font-size: .9rem; margin: 0; }
+.cv-head .cv-links a { white-space: nowrap; }
+
+.cv-section { margin-top: 2.2rem; }
+.cv-section h2 {
+  font-family: var(--ui);
+  font-weight: 400;
+  font-size: 1.35rem;
+  color: var(--green-text);
+  letter-spacing: 0;
+  margin: 0 0 .6rem;
+}
+.cv-entry {
+  display: grid;
+  grid-template-columns: 6.25rem minmax(0, 1fr);
+  gap: 1.1rem;
+  padding: .32rem 0;
+  border: none;
+}
+.cv-entry:last-child { border-bottom: none; }
+.cv-date {
+  text-align: right;
+  font-family: var(--ui);
+  font-size: .86rem;
+  color: var(--muted);
+  padding-top: .18rem;
+  white-space: nowrap;
+}
+.cv-main { line-height: 1.55; }
+.cv-role { font-weight: 600; }
+.cv-org { font-style: italic; }
+.cv-detail { font-size: .9rem; color: var(--muted); margin-top: .1rem; line-height: 1.5; }
+.cv-pub { font-size: .97rem; }
+
+@media (max-width: 640px) {
+  .cv-entry { grid-template-columns: 1fr; gap: .05rem; padding: .5rem 0; }
+  .cv-date { text-align: left; }
+  .cv-head .cv-name { font-size: 2.1rem; }
+}

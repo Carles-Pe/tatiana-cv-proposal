@@ -37,7 +37,7 @@ website:
         href: https://github.com/tatisgg
         aria-label: "GitHub profile of tatisgg"
   page-footer:
-    left: "© 2026 Tatiana González Grandón · draft for review, 8 December 2026"
+    left: "© 2026 Tatiana González Grandón · draft for review, 16 December 2026"
     right:
       - text: "GitHub"
         href: https://github.com/tatisgg
@@ -47,7 +47,7 @@ website:
 format:
   html:
     theme:
-      light: [brand, assets/theme.scss, assets/layout-common.scss, assets/layout-a.scss, assets/menu-drawer.scss]
+      light: [brand, assets/theme.scss, assets/layout-common.scss, assets/layout-a.scss, assets/menu-drawer.scss, assets/cv-style.scss]
     toc: true
     toc-title: "On this page"
     toc-depth: 2

@@ -4,8 +4,6 @@ title: "Cite and credits"
 
 Please cite the [Autarky method paper](../autarky-minigrids/cite.qmd).
 
-**Licence:** MIT.
+Built by Munyaneza Armel and Alessandro Onori, with Tatiana González Grandón. <span class="ph">[roles to be confirmed]</span>
 
-::: {.callout-note appearance="simple"}
-To be written: the people who built the frontend and backend.
-:::
+**Licence:** MIT.

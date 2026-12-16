@@ -4,107 +4,276 @@
 
 cv:
   name: Tatiana González Grandón
-  headline: "[Tatiana adds: position], NTNU"
+  headline: Senior Researcher, NTNU, Faculty of Economics
   location: Trondheim, Norway
+  email: tatiana.grandon@ntnu.no
+  photo: ../assets/img/portrait.jpg
   social_networks:
+    - network: ORCID
+      username: 0000-0001-6587-0144
     - network: GitHub
       username: tatisgg
   sections:
-    Research interests:
-      - "Energy access and decentralised electrification; mini-grid sizing and dispatch under uncertainty; chance-constrained optimisation; electricity demand forecasting; climate risk in energy planning."
+    Current positions and affiliations:
+      - position: Senior Researcher
+        company: Norwegian University of Science and Technology (NTNU), Faculty of Economics
+        date: "2024–"
+      - position: Advisory Board
+        company: ERC UNRULY project from Prof. Andrea Nightingale, University of Oslo
+        date: "2024–2029"
+      - position: Research Affiliate
+        company: African Institute for Sustainable Energy and System Analysis (AISESA), Senegal
+        date: "2024–2029"
+      - position: Short Lecturer
+        company: Climate and Energy Economics, Pan African University Water, Energy and Climate Change, Algeria
+        date: "2025–2028"
 
-    Positions:
-      - "[Tatiana adds: positions, newest first, with years and institution]"
+    Previous positions:
+      - position: Associate Academic Officer
+        company: United Nations University, Bonn
+        date: "2023–2024"
+        summary: Energy lead for the Water–Energy–Food nexus in Global South; research and policy work on energy access, agri-PV, mini-grids, solar water pumping, and climate adaptation.
+      - position: Senior Scientist
+        company: Europa-Universität Flensburg
+        date: "2022–2023"
+        summary: Coordinator, DAAD EPOS master's programme in Energy and Environment.
+      - position: Rural Electrification Affiliate
+        company: MIT Universal Energy Lab
+        date: "2020–2022"
+      - position: Development Economist Consultant
+        company: UNIDO, UNDP, USAID and GIZ, through INENSUS GmbH
+        date: "2019–2023"
+        summary: Rural energy access, climate adaptation and rural development.
+      - position: Scientist and Lecturer
+        company: Humboldt-Universität zu Berlin, Faculty of Economics
+        date: "2018–2022"
 
-    Education:
-      - "[Tatiana adds: degrees, with years and institution]"
+    Academic career:
+      - position: PhD in Mathematics
+        company: Humboldt-Universität zu Berlin
+        date: 2019
+        summary: "summa cum laude. Thesis: *Stochastic Optimization with Applications to Energy Economics*."
+      - position: M.Sc. Applied Mathematics
+        company: Technische Universität Berlin
+        date: 2014
+        summary: Grade A+; DFG–Einstein Berlin Mathematical School scholarship.
+      - position: B.Sc./Licenciatura Mathematics
+        company: Universidad Nacional Autónoma de México
+        date: 2011
+        summary: Grade A+.
+      - position: B.Sc./Licenciatura Economics
+        company: Instituto Tecnológico Autónomo de México
+        date: 2011
+        summary: Grade A-.
 
-    Publications:
-      - title: Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints
-        authors:
-          - N. Ouanes
-          - "*T. González Grandón*"
-          - H. Heitsch
-          - R. Henrion
-        journal: Annals of Operations Research
+    Awards:
+      - name: NTNU Rector's Outstanding Academic Fellow, STAR Programme (2026–2030).
+        date: 2026
+      - name: Robert Bosch Stiftung, Transformative and Transdisciplinary Research Award.
+        date: 2024
+      - name: Deutsche Forschungsgemeinschaft Excellence Award for PhD / MATH+ Einstein Certificate.
+        date: 2019
+
+    Project leadership and third-party funding:
+      - position: DECODE
+        company: EU Driving Urban Transitions
+        date: "2026–2028"
+        summary: PI and consortium leader; decentralized energy communities with a decentralized economy; 9 partners, EUR 1.6 million.
+      - position: UNRISK
+        company: NTNU Interdisciplinary
+        date: "2026–2028"
+        summary: PI Uncertainty and Risks in Climate and Energy Adaptations, with Mrudhula Koshy and Hilde Refstide, EUR 60.000
+      - position: OPEN4CEC
+        company: EU Driving Urban Transitions
+        date: "2024–2027"
+        summary: NTNU PI/coordinator and work-package lead; Operations Research for Citizen Energy Communities; Pilot first Energy Community in Trondheim. EUR 450,000.
+      - position: Swarm Grid Electrification
+        company: PGMO–Électricité de France
+        date: "2025–2026"
+        summary: PI; Community-led rural electrification in Madagascar; EUR 35,000.
+      - position: NTNU Interdisciplinary Energy
+        company: Two projects
         date: 2025
-      - title: "[Tatiana adds: title]"
-        authors:
-          - "*T. González Grandón*"
-          - et al.
-        journal: Applied Energy
+        summary: PI, South's Pluriverse Electrification for Climate-Resilient Rural Communities in Uganda (NOK 150,000); co-PI, Nordic Swarm Grids Cabin Culture (NOK 150,000).
+      - position: ENERGICA
+        company: "Horizon 2020: Energy Access in Urban and Rural Africa"
+        date: "2023–2025"
+        summary: Work-package lead; Consortium coordinated by Prof. Boris Heinz (TU Berlin). 10 million- Consortium-wide.
+      - position: RETO-DOSSO-II
+        company: BMBF Client II
+        date: "2023–2024"
+        summary: Renewable energy and climate risk in Dosso, Niger; Principal Investigator UNU-EHS. EUR 200,000.
+      - position: Energy–water infrastructure
+        company: PGMO–Électricité de France
+        date: "2022–2024"
+        summary: PI, open-source design and operation for rural electrification; EUR 20,000.
+      - position: Climate–Economics forecasting
+        company: Joachim Herz Stiftung
+        date: "2022–2024"
+        summary: Classical and hybrid forecasting; EUR 15,000.
+      - position: EM³S
+        company: ZIM–BMWK, Germany
+        date: "2020–2022"
+        summary: Co-PI at INENSUS; dispatch optimization and forecasting for Tanzanian micro-grids; EUR 250,000.
+
+    PhD supervision:
+      - name: Main PhD Supervisor, FME NorthWind Sustainability (recruitment ongoing)
+        date: "2027–"
+      - name: Laura Campagna (NTNU / Peace Research Institute Oslo), Main supervisor; Cedar Patterson (University of Oslo) co-supervisor with Prof. Andrea Nightingale.
+        date: "2025–2028"
+      - name: Nesrine Ouanes (Humboldt-Universität zu Berlin), Main supervisor; expected completion November 2026.
+        date: "2023–2026"
+
+    Journal articles:
+      - title: "Isolated or Interconnected? An Equilibrium Framework for Swarm Electrification in Rural Energy Planning"
+        authors: ["Ouanes, N.", "**González Grandón, T.**", "Fuchs, I.", "Gabriel, S."]
+        journal: Energy Economics
+        date: 2026
+      - title: "Disobedient Energy Modelling: A Method for Co-Producing Citizen Energy Communities"
+        authors: ["**González Grandón, T.**", "Campagna, L."]
+        journal: Science as Culture (forthcoming)
+        date: 2026
+      - title: Quantum annealing for joint chance-constrained unit commitment
+        authors: ["Ribes Marzá, D.", "**González Grandón, T.**"]
+        journal: Journal of Mathematics in Industry
+        date: 2026
+      - title: Advancing transformational leadership for climate action
+        authors: ["Joshi, N. et al., including **González Grandón, T.**"]
+        journal: npj Climate Action
+        date: 2025
+      - title: "European Energy Vision 2060: Charting Diverse Pathways for Europe's Energy Transition"
+        authors: ["Barani, M. et al., including **González Grandón, T.**"]
+        journal: Renewable and Sustainable Energy Reviews
+        date: 2025
+      - title: Optimizing the economic dispatch of weakly-connected mini-grids under uncertainty using joint chance constraints
+        authors: ["Ouanes, N.", "**González Grandón, T.**", "Heitsch, H.", "Henrion, R."]
+        journal: Annals of Operations Research
+        date: 2024
+      - title: "National Electricity Forecast based on ARIMA and LSTM Neural Network: Case of Ukraine"
+        authors: ["**González Grandón, T.**", "Schwenzer, J.", "Steens, T.", "Breuing, J."]
+        journal: Applied Energy 355
         doi: 10.1016/j.apenergy.2023.122249
         date: 2024
-      - title: "[Tatiana adds: the full list, or it is pulled from ORCID]"
-        authors: []
+      - title: A Market-Driven Management Model for Renewable-Powered Under-the-grid Mini-Grids
+        authors: ["**González Grandón, T.**", "de Cuadra García, F.", "Pérez-Arriaga, I."]
+        journal: Energies 14(23):7881
+        date: 2021
+      - title: Joint Model of Probabilistic-Robust (Probust) Constraints Applied to Gas Network Optimization
+        authors: ["Adelhütte, D.", "Aßmann, D.", "**González Grandón, T.** et al."]
+        journal: Vietnam Journal of Mathematics 49:1097–1130
+        date: 2021
+      - title: Dynamic probabilistic constraints under continuous random distributions
+        authors: ["**González Grandón, T.**", "Henrion, R.", "Pérez-Aros, P."]
+        journal: Mathematical Programming
+        date: 2020
+      - title: A joint model of probust constraints for gas transport management in stationary networks
+        authors: ["**González Grandón, T.**", "Heitsch, H.", "Henrion, R."]
+        journal: Computational Management Science 14:443–460
+        date: 2017
+
+    Book chapters and Development Cooperation publications:
+      - title: Historical Perspectives on Rural Energy Cooperatives
+        authors: ["Holstenkamp, L.", "**González Grandón, T.**"]
+        journal: In Research Handbook on Low Carbon Communities (forthcoming)
+        date: 2026
+      - title: "Deconstructing the Sustainability Understanding of Private-led Mini-grid Governance: Case Study of Nigeria"
+        authors: ["**González Grandón, T.**", "Siddiqui, T."]
+        journal: Springer
+        date: 2024
+      - title: Clean Energy Mini-grid Policy Development Guide
+        authors: ["Peterschmidt, N.", "Bavad, M.", "**González Grandón, T.** et al."]
+        journal: UNIDO
+        date: 2020
+      - title: "KeyMaker Model Fundamentals: Mini-grids as a Tool for Inclusion of Deep Rural Communities"
+        authors: ["**González Grandón, T.**", "Peterschmidt, N."]
+        journal: African Development Bank
+        date: 2019
+
+    Submitted manuscripts:
+      - title: "De-risking or Re-risking? The Spatial Politics of Mini-grid Finance in Rural Africa"
+        authors: ["**González Grandón, T.**"]
+        journal: Submitted to Development and Change
+      - title: The Epistemic Politics of Rural Energy Access in Africa
+        authors: ["**González Grandón, T.**", "Sokona, Y.", "Tesfamichael, M. et al."]
+        journal: Submitted to Energy and Climate
+      - title: Spatialised Embodied Risks
+        authors: ["**González Grandón, T.**"]
+        journal: Submitted to Finance and Space
 
     Research software:
-      - name: Autarky
-        date: 2025 – present
-        summary: Open-source Julia/JuMP framework for sizing and dispatch of mini-grids under four uncertainties, with deterministic, expected-value and chance-constrained models. Software paper for JOSS in preparation.
-        highlights:
-          - "[github.com/tatisgg/Autarky-Minigrids](https://github.com/tatisgg/Autarky-Minigrids)"
-      - name: Autarky web platform
+      - position: Autarky
+        company: mini-grid sizing and dispatch under uncertainty, Julia/JuMP
+        date: "2025–"
+        summary: Deterministic, expected-value and chance-constrained models. Software paper for JOSS in preparation. [github.com/tatisgg/Autarky-Minigrids](https://github.com/tatisgg/Autarky-Minigrids)
+      - position: Autarky web platform
+        company: runs the Autarky models in a browser
         date: 2025
-        summary: A web interface that runs the Autarky models for planners without programming.
-        highlights:
-          - "[autarky-minigrid.vercel.app](https://autarky-minigrid.vercel.app)"
-      - name: oRaklE
-        summary: R package on CRAN for multi-horizon electricity demand forecasting in hourly resolution. With J. Schwenzer and S. Maxand.
-        highlights:
-          - "[github.com/Autarky-Power/oraklE_R](https://github.com/Autarky-Power/oraklE_R)"
-      - name: Climate-OnSSET
-        summary: Climate-risk-aware extension of the OnSSET electrification planning model.
-        highlights:
-          - "[github.com/Energy-Access/climate-onsset](https://github.com/Energy-Access/climate-onsset)"
+        summary: "[autarky-minigrid.vercel.app](https://autarky-minigrid.vercel.app)"
+      - position: oRaklE
+        company: R package on CRAN
+        summary: Multi-horizon electricity demand forecasting in hourly resolution, with J. Schwenzer and S. Maxand. [github.com/Autarky-Power/oraklE_R](https://github.com/Autarky-Power/oraklE_R)
+      - position: Climate-OnSSET
+        company: climate-risk-aware electrification planning, Python
+        summary: With P. Crespo del Granado, J. Eggen Skaug and S. Midtbu Skjerven. [github.com/Energy-Access/climate-onsset](https://github.com/Energy-Access/climate-onsset)
 
-    Supervision:
-      - "Student project thesis: ENSO, MJO and hydropower in Uruguay. [Tatiana adds: students, year]"
-      - "OSeMOSYS for Sierra Leone, developed by Alessandro Onori from code started in her group."
-      - "[Tatiana adds: other students supervised]"
+    Student projects:
+      - name: "ENSO, MJO and hydropower in Uruguay: student project thesis, supervised. [Tatiana adds: students, year]"
+      - name: OSeMOSYS for Sierra Leone, developed by Alessandro Onori from code started in her group.
 
-    Teaching:
-      - "Autarky used in the iDesignRES EU project and the EMP-A 2025 training, Addis Ababa."
-      - "[Tatiana adds: courses taught]"
-
-    Grants and projects:
-      - "[Tatiana adds: grants and research projects]"
+    Languages and software:
+      - label: Languages
+        details: Spanish (native); English and German (C1); French (A2); Norwegian (A1).
+      - label: Software
+        details: Python, Julia, R, LaTeX, Git, MATLAB, GAMS, HOMER, Autarky Mini-grids, REM, OSeMOSYS.
 
 design:
-  theme: classic
+  theme: moderncv
   page:
     size: a4
+    top_margin: 1.6cm
+    bottom_margin: 1.6cm
+    left_margin: 1.6cm
+    right_margin: 1.6cm
     show_footer: true
-    show_top_note: true
+    show_top_note: false
+  header:
+    photo_width: 2.6cm
+  sections:
+    space_between_regular_entries: 0.5em
+    space_between_text_based_entries: 0.3em
   colors:
     body: rgb(28, 43, 51)
-    name: rgb(28, 43, 51)
+    name: rgb(115, 115, 115)
     headline: rgb(85, 101, 109)
-    connections: rgb(14, 107, 102)
-    section_titles: rgb(14, 107, 102)
-    links: rgb(14, 107, 102)
-    footer: rgb(85, 101, 109)
-    top_note: rgb(85, 101, 109)
+    connections: rgb(85, 101, 109)
+    section_titles: rgb(89, 178, 76)
+    links: rgb(59, 118, 50)
+    footer: rgb(115, 115, 115)
   typography:
-    alignment: left
     font_family:
       body: Source Sans 3
-      name: Gentium Book Plus
+      name: Source Sans 3
       headline: Source Sans 3
       connections: Source Sans 3
-      section_titles: Gentium Book Plus
+      section_titles: Source Sans 3
     font_size:
-      name: 26pt
-  header:
-    alignment: left
-  section_titles:
-    type: with_partial_line
+      body: 9.5pt
+  templates:
+    experience_entry:
+      main_column: "**POSITION**, *COMPANY*\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: DATE
+    normal_entry:
+      main_column: "NAME\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: DATE
+    publication_entry:
+      main_column: "AUTHORS *TITLE*. JOURNAL."
+      date_and_location_column: DATE
 
 locale:
   language: english
 
 settings:
-  current_date: "2026-12-02"
+  current_date: "2026-12-16"
   render_command:
     output_folder: rendercv_output
     dont_generate_png: true

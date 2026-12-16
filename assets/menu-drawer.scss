@@ -54,14 +54,14 @@
     position: fixed; left: 0; top: calc(var(--nav-h) + var(--s4, 32px)); z-index: 1037;
     display: flex; align-items: center; gap: 8px;
     writing-mode: vertical-rl; transform: rotate(180deg);
-    padding: 14px 7px; border: 1px solid var(--teal); border-left: none;
+    padding: 14px 7px; border: 1px solid var(--green-text); border-left: none;
     border-radius: 999px 0 0 999px;
-    background: #fff; color: var(--teal);
+    background: #fff; color: var(--green-text);
     font-family: var(--ui); font-size: .78rem; font-weight: 500; letter-spacing: .04em;
     cursor: pointer;
     transition: opacity var(--drawer-speed) ease, background .15s ease, color .15s ease;
   }
-  .menu-handle:hover, .menu-handle:focus-visible { background: var(--teal); color: #fff; }
+  .menu-handle:hover, .menu-handle:focus-visible { background: var(--green-text); color: #fff; }
   .menu-handle .bars { display: inline-block; width: 12px; height: 9px; transform: rotate(90deg);
     background: linear-gradient(currentColor 0 0) top / 100% 1.5px no-repeat,
                 linear-gradient(currentColor 0 0) center / 100% 1.5px no-repeat,

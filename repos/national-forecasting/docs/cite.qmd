@@ -2,8 +2,10 @@
 title: "Cite and credits"
 ---
 
-::: {.callout-note appearance="simple"}
-To be written: the paper this code belongs to, and its authors.
-:::
+This repository holds the code behind:
+
+> González Grandón, T., Schwenzer, J., Steens, T., Breuing, J. (2024). National Electricity Forecast based on ARIMA and LSTM Neural Network: Case of Ukraine. *Applied Energy* 355. [doi:10.1016/j.apenergy.2023.122249](https://doi.org/10.1016/j.apenergy.2023.122249)
+
+The R package [oRaklE](../orakle/index.qmd) builds on the same method.
 
 **Licence:** MIT.

@@ -1,8 +1,8 @@
 ## Tatiana González Grandón
 
-[Tatiana adds: position], NTNU, Trondheim. I work on reliable, affordable electricity where the grid is weak or absent: mini-grids under uncertainty, electricity demand forecasting, and climate risk in electrification planning.
+Senior Researcher at NTNU, Faculty of Economics. I work on reliable, affordable electricity where the grid is weak or absent: mini-grids under uncertainty, electricity demand forecasting, energy communities, and climate risk in electrification planning.
 
-**Website and CV:** [tatisgg.github.io](https://tatisgg.github.io) · **ORCID:** [to confirm]
+**Website and CV:** [tatisgg.github.io](https://tatisgg.github.io) · **ORCID:** [0000-0001-6587-0144](https://orcid.org/0000-0001-6587-0144)
 
 ### Projects
 

@@ -30,4 +30,4 @@ Ongoing work extends Autarky to swarm-grids and to tariff design under uncertain
 ## Also part of Autarky
 
 - [Autarky web platform](../autarky-web/index.qmd): run the models from a browser.
-- [Joint chance constraints](../minigrid-jcc/index.qmd): the code behind the 2025 paper.
+- [Joint chance constraints](../minigrid-jcc/index.qmd): the code behind the 2024 paper.
