@@ -2,9 +2,9 @@
 title: "Install"
 ---
 
-Most people do not need to install anything: use the [live app](https://autarky-minigrid.vercel.app).
+Most people do not need to install anything: use the live platform at [autarky.open4cec.eu](https://autarky.open4cec.eu).
 
-To run it yourself, the repository has two parts:
+To run the first version yourself, the repository has two parts:
 
 - `frontend/`: the Next.js app.
 - `backend/`: the Julia model and API, plus the Streamlit viewer.

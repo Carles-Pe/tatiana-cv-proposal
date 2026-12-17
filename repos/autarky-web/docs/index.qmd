@@ -7,7 +7,9 @@ The web platform puts the [Autarky models](../autarky-minigrids/index.qmd) onlin
 
 It is free and open source, built on published methods (including chance-constrained stochastic optimisation), and designed for low-resource settings.
 
-## How it is built
+The platform runs at **[autarky.open4cec.eu](https://autarky.open4cec.eu)**. The repository linked here holds its first version (2025).
+
+## How the first version is built
 
 | Layer | What it does |
 |---|---|
@@ -17,4 +19,4 @@ It is free and open source, built on published methods (including chance-constra
 
 ## Links
 
-- Live app: [autarky-minigrid.vercel.app](https://autarky-minigrid.vercel.app)
+- Live platform: [autarky.open4cec.eu](https://autarky.open4cec.eu)

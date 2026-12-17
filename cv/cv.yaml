@@ -208,7 +208,7 @@ cv:
       - position: Autarky web platform
         company: runs the Autarky models in a browser
         date: 2025
-        summary: "[autarky-minigrid.vercel.app](https://autarky-minigrid.vercel.app)"
+        summary: "[autarky.open4cec.eu](https://autarky.open4cec.eu)"
       - position: oRaklE
         company: R package on CRAN
         summary: Multi-horizon electricity demand forecasting in hourly resolution, with J. Schwenzer and S. Maxand. [github.com/Autarky-Power/oraklE_R](https://github.com/Autarky-Power/oraklE_R)

@@ -40,7 +40,7 @@ projects:
     owner: tatisgg
     repo: tatisgg/Autarky-minigrid-Website
     language: Next.js, Julia
-    status: "Live at autarky-minigrid.vercel.app"
+    status: "Live at autarky.open4cec.eu"
     summary: "A guided web interface that runs the Autarky models online for planners and agencies without programming."
 
   - slug: minigrid-jcc
